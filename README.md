@@ -1,15 +1,12 @@
 # 🏠 Realitní Radar Čelákovice
 
-Poslední aktualizace: **29.11.2026 02:55:46 (ČR)**  
+Poslední aktualizace: **29.11.2026 10:45:02 (ČR)**  
 Stav posledního skenu (nalezeno aktivních): `Sreality: 0 | Reality.iDNES: 26 | Bazoš: 7`
 
 | Status | Název / Odkaz | Cena | Zdroj | První výskyt |
 | :--- | :--- | :--- | :--- | :--- |
 | **📉 Změna ceny** | [[Pozemek/Jiné] prodejstavebního pozemku 767 m² (Druhá, Čelákovice - Záluží)](https://reality.idnes.cz/detail/prodej/pozemek/celakovice-druha/6ad1cb3e9b46a3cb7a085318/) | 8 437 000 Kč (11 000 Kč/m²
 			) (původně 8 437 000 Kč(11 000 Kč/m²
-			)) | Reality.iDNES | 2026-10-20 |
-| **📉 Změna ceny** | [[Pozemek/Jiné] prodejstavebního pozemku 950 m² (Čelákovice)](https://reality.idnes.cz/detail/prodej/pozemek/celakovice/695c0ef0a0248712e70a3b9b/) | 8 990 000 Kč (9 463 Kč/m²
-			) (původně 8 990 000 Kč(9 463 Kč/m²
 			)) | Reality.iDNES | 2026-10-20 |
 | **📉 Změna ceny** | [[Dům] prodejnájemního domu, činžáku 675 m² (Vašátkova, Čelákovice)](https://reality.idnes.cz/detail/prodej/komercni-nemovitost/celakovice-vasatkova/6a0b1afedd325248c406a223/) | 42 000 000 Kč (62 222 Kč/m²
 			) (původně Cena na vyžádání) | Reality.iDNES | 2026-10-20 |
@@ -55,6 +52,9 @@ Stav posledního skenu (nalezeno aktivních): `Sreality: 0 | Reality.iDNES: 26 |
 | **❌ Staženo z inzerce** | [[Byt] prodejbytu 2+1 57 m² (náměstí 5. května, Čelákovice)](https://reality.idnes.cz/detail/prodej/byt/celakovice-namesti-5-kvetna/6ac96772dcb6f708540a4c2d/) | 6 199 999 Kč | Reality.iDNES + Bazoš.cz | 2026-10-20 |
 | **❌ Staženo z inzerce** | [[Byt] prodejbytu 4+kk 109 m² (Sokolovská, Čelákovice)](https://reality.idnes.cz/detail/prodej/byt/celakovice-sokolovska/6a8f6aa8576c3a744f03dc93/) | 11 800 000 Kč | Reality.iDNES | 2026-10-20 |
 | **❌ Staženo z inzerce** | [[Byt] prodejbytu 3+kk 76 m² (Volmanova, Čelákovice)](https://reality.idnes.cz/detail/prodej/byt/celakovice-volmanova/6aa13f9c2307e554f700e7b2/) | 10 790 000 Kč | Reality.iDNES | 2026-10-20 |
+| **❌ Staženo z inzerce** | [[Pozemek/Jiné] prodejstavebního pozemku 950 m² (Čelákovice)](https://reality.idnes.cz/detail/prodej/pozemek/celakovice/695c0ef0a0248712e70a3b9b/) | 8 990 000 Kč (9 463 Kč/m²
+			) (původně 8 990 000 Kč(9 463 Kč/m²
+			)) | Reality.iDNES | 2026-10-20 |
 | **❌ Staženo z inzerce** | [[Dům] prodejdomu 151 m² s pozemkem 886 m² (Ferlesova, Čelákovice - Sedlčánky)](https://reality.idnes.cz/detail/prodej/dum/celakovice-ferlesova/6ac79074fb3f98020a00f0de/) | 15 490 000 Kč (původně 15 980 000 Kč) | Reality.iDNES | 2026-10-20 |
 | **❌ Staženo z inzerce** | [[Byt] prodejbytu 2+1 58 m² (Spojovací, Čelákovice)](https://reality.idnes.cz/detail/prodej/byt/celakovice-spojovaci/6ac7761cfea928a5820f70e9/) | 4 999 000 Kč | Reality.iDNES | 2026-10-20 |
 | **❌ Staženo z inzerce** | [[Dům] prodejdomu 193 m² s pozemkem 706 m² (Čtvrtá, Čelákovice)](https://reality.idnes.cz/detail/prodej/dum/celakovice-ctvrta/6ab2629bee3567e6870c9186/) | 16 490 000 Kč | Reality.iDNES | 2026-10-20 |
