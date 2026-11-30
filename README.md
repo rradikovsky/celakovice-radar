@@ -1,10 +1,12 @@
 # 🏠 Realitní Radar Čelákovice
 
-Poslední aktualizace: **30.11.2026 10:21:33 (ČR)**  
-Stav posledního skenu (nalezeno aktivních): `Sreality: 0 | Reality.iDNES: 26 | Bazoš: 7`
+Poslední aktualizace: **30.11.2026 23:53:55 (ČR)**  
+Stav posledního skenu (nalezeno aktivních): `Sreality: 0 | Reality.iDNES: 26 | Bazoš: 8`
 
 | Status | Název / Odkaz | Cena | Zdroj | První výskyt |
 | :--- | :--- | :--- | :--- | :--- |
+| **🔥 Novinka** | [[Byt] prodej bytu 2+kk 48 m² (Sokolovská, Čelákovice)](https://reality.idnes.cz/detail/prodej/byt/celakovice-sokolovska/6b0db4d005c9dfa4b50b0e2a/) | 5 190 000 Kč | Reality.iDNES | 2026-11-30 |
+| **🔥 Novinka** | [[Byt] Čelákovice, prodej bytu 2+kk, 47,59 m2](https://reality.bazos.cz/inzerat/227159676/celakovice-prodej-bytu-2kk-4759-m2.php) | 5 190 000 Kč | Bazoš.cz | 2026-11-30 |
 | **📉 Změna ceny** | [[Pozemek/Jiné] prodejstavebního pozemku 767 m² (Druhá, Čelákovice - Záluží)](https://reality.idnes.cz/detail/prodej/pozemek/celakovice-druha/6ad1cb3e9b46a3cb7a085318/) | 8 437 000 Kč (11 000 Kč/m²
 			) (původně 8 437 000 Kč(11 000 Kč/m²
 			)) | Reality.iDNES | 2026-10-20 |
