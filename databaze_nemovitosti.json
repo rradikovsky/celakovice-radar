@@ -259,7 +259,7 @@
     "price": "10 500 000 Kč",
     "url": "https://reality.idnes.cz/detail/prodej/dum/celakovice-v-prokope/6ad77158230ff360a4001394/",
     "source": "Reality.iDNES",
-    "status": "✅ Aktivní",
+    "status": "❌ Staženo z inzerce",
     "first_seen": "2026-10-20",
     "fingerprint": "Dům_150_10500000"
   },
@@ -451,5 +451,14 @@
     "status": "✅ Aktivní",
     "first_seen": "2026-11-30",
     "fingerprint": "Byt_59_5200000"
+  },
+  "idnes_6b0fe5342ffd291c120357ad": {
+    "title": "[Byt] prodej bytu 2+1 52 m² (Spojovací, Čelákovice)",
+    "price": "4 820 800 Kč",
+    "url": "https://reality.idnes.cz/detail/prodej/byt/celakovice-spojovaci/6b0fe5342ffd291c120357ad/",
+    "source": "Reality.iDNES",
+    "status": "🔥 Novinka",
+    "first_seen": "2026-12-03",
+    "fingerprint": "Byt_52_4800000"
   }
 }
