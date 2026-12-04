@@ -409,10 +409,10 @@
   },
   "bz_226931925": {
     "title": "[Dům] Prodej RD Čelákovice - Sedlčánky",
-    "price": "13 500 000 Kč",
+    "price": "12 990 000 Kč (původně 13 500 000 Kč)",
     "url": "https://reality.bazos.cz/inzerat/226931925/prodej-rd-celakovice-sedlcanky.php",
     "source": "Bazoš.cz",
-    "status": "✅ Aktivní",
+    "status": "📉 Změna ceny",
     "first_seen": "2026-11-25",
     "fingerprint": "Dům_x_13500000"
   },
@@ -457,7 +457,7 @@
     "price": "4 820 800 Kč",
     "url": "https://reality.idnes.cz/detail/prodej/byt/celakovice-spojovaci/6b0fe5342ffd291c120357ad/",
     "source": "Reality.iDNES",
-    "status": "🔥 Novinka",
+    "status": "✅ Aktivní",
     "first_seen": "2026-12-03",
     "fingerprint": "Byt_52_4800000"
   }
