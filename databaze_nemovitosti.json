@@ -28,7 +28,7 @@
     "price": "217 691 Kč",
     "url": "https://reality.bazos.cz/inzerat/224966373/spekulacni-stat-907-m-podil-67-o-vymere-605-m.php",
     "source": "Bazoš.cz",
-    "status": "✅ Aktivní",
+    "status": "❌ Staženo z inzerce",
     "first_seen": "2026-10-19"
   },
   "bz_223189436": {
@@ -460,5 +460,14 @@
     "status": "✅ Aktivní",
     "first_seen": "2026-12-03",
     "fingerprint": "Byt_52_4800000"
+  },
+  "bz_227384280": {
+    "title": "[Pozemek] Spekulační - stát 907 m², Podíl 67 % o výměře 605 m²",
+    "price": "217 691 Kč",
+    "url": "https://reality.bazos.cz/inzerat/227384280/spekulacni-stat-907-m-podil-67-o-vymere-605-m.php",
+    "source": "Bazoš.cz",
+    "status": "🔥 Novinka",
+    "first_seen": "2026-12-06",
+    "fingerprint": "Pozemek_907_200000"
   }
 }
