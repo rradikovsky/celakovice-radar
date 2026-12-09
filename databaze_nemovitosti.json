@@ -232,7 +232,7 @@
     "price": "7 360 500 Kč (10 500 Kč/m²\n\t\t\t) (původně 7 360 500 Kč(10 500 Kč/m²\n\t\t\t))",
     "url": "https://reality.idnes.cz/detail/prodej/pozemek/celakovice-ctvrta/6ab376b2dac44043240eaa2c/",
     "source": "Reality.iDNES",
-    "status": "📉 Změna ceny",
+    "status": "❌ Staženo z inzerce",
     "first_seen": "2026-10-20",
     "fingerprint": "Pozemek/Jiné_701_736050000000"
   },
@@ -469,5 +469,14 @@
     "status": "✅ Aktivní",
     "first_seen": "2026-12-06",
     "fingerprint": "Pozemek_907_200000"
+  },
+  "idnes_6b19b1405cd2c7c26e084179": {
+    "title": "[Byt] prodej bytu 4+kk 103 m² (Sokolovská, Čelákovice)",
+    "price": "10 680 000 Kč",
+    "url": "https://reality.idnes.cz/detail/prodej/byt/celakovice-sokolovska/6b19b1405cd2c7c26e084179/",
+    "source": "Reality.iDNES",
+    "status": "🔥 Novinka",
+    "first_seen": "2026-12-09",
+    "fingerprint": "Byt_103_10700000"
   }
 }
