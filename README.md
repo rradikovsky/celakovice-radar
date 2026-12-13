@@ -1,6 +1,6 @@
 # 🏠 Realitní Radar Čelákovice
 
-Poslední aktualizace: **12.12.2026 11:35:05 (ČR)**  
+Poslední aktualizace: **13.12.2026 03:16:36 (ČR)**  
 Stav posledního skenu (nalezeno aktivních): `Sreality: 0 | Reality.iDNES: 26 | Bazoš: 5`
 
 | Status | Název / Odkaz | Cena | Zdroj | První výskyt |
@@ -13,6 +13,7 @@ Stav posledního skenu (nalezeno aktivních): `Sreality: 0 | Reality.iDNES: 26 |
 | **📉 Změna ceny** | [[Pozemek/Jiné] prodejkomerčního objektu (jiného typu) 675 m² (Vašátkova, Čelákovice)](https://reality.idnes.cz/detail/prodej/komercni-nemovitost/celakovice-vasatkova/6a0b1a04fe4f9d91480fb175/) | 42 000 000 Kč (62 222 Kč/m²
 			) (původně Cena na vyžádání) | Reality.iDNES | 2026-10-20 |
 | **📉 Změna ceny** | [[Dům] Prodej RD Čelákovice - Sedlčánky](https://reality.bazos.cz/inzerat/226931925/prodej-rd-celakovice-sedlcanky.php) | 12 990 000 Kč (původně 13 500 000 Kč) | Bazoš.cz | 2026-11-25 |
+| **📉 Změna ceny** | [[Byt] prodej bytu 4+kk 103 m² (Sokolovská, Čelákovice)](https://reality.idnes.cz/detail/prodej/byt/celakovice-sokolovska/6b19b1405cd2c7c26e084179/) | 10 500 000 Kč (původně 10 680 000 Kč) | Reality.iDNES | 2026-12-09 |
 | **✅ Aktivní** | [[Dům] prodejdomu 180 m² s pozemkem 875 m² (Čelákovice - Sedlčánky)](https://reality.idnes.cz/detail/prodej/dum/celakovice/6a315d8de2d9dc9bdc08c1e8/) | 14 490 000 Kč | Reality.iDNES | 2026-10-20 |
 | **✅ Aktivní** | [[Dům] prodejdomu 192 m² s pozemkem 700 m² (Druhá, Čelákovice - Záluží)](https://reality.idnes.cz/detail/prodej/dum/celakovice-druha/6ab24b9c61c1da840308837b/) | 15 900 000 Kč | Reality.iDNES | 2026-10-20 |
 | **✅ Aktivní** | [[Dům] prodejdomu 192 m² s pozemkem 735 m² (Druhá, Čelákovice - Záluží)](https://reality.idnes.cz/detail/prodej/dum/celakovice-druha/6ab24b9c7a49b125ab09b704/) | 16 990 000 Kč | Reality.iDNES | 2026-10-20 |
@@ -41,7 +42,6 @@ Stav posledního skenu (nalezeno aktivních): `Sreality: 0 | Reality.iDNES: 26 |
 | **✅ Aktivní** | [[Byt] Čelákovice, prodej bytu 2+kk, 47,59 m2](https://reality.bazos.cz/inzerat/227159676/celakovice-prodej-bytu-2kk-4759-m2.php) | 5 190 000 Kč | Bazoš.cz | 2026-11-30 |
 | **✅ Aktivní** | [[Byt] prodej bytu 2+1 52 m² (Spojovací, Čelákovice)](https://reality.idnes.cz/detail/prodej/byt/celakovice-spojovaci/6b0fe5342ffd291c120357ad/) | 4 820 800 Kč | Reality.iDNES | 2026-12-03 |
 | **✅ Aktivní** | [[Pozemek] Spekulační - stát 907 m², Podíl 67 % o výměře 605 m²](https://reality.bazos.cz/inzerat/227384280/spekulacni-stat-907-m-podil-67-o-vymere-605-m.php) | 217 691 Kč | Bazoš.cz | 2026-12-06 |
-| **✅ Aktivní** | [[Byt] prodej bytu 4+kk 103 m² (Sokolovská, Čelákovice)](https://reality.idnes.cz/detail/prodej/byt/celakovice-sokolovska/6b19b1405cd2c7c26e084179/) | 10 680 000 Kč | Reality.iDNES | 2026-12-09 |
 | **❌ Staženo z inzerce** | [[Bazoš Byt] Čelákovice, prodej DV bytu 2+1/L o celkové výměře 55 m2, uli](https://reality.bazos.cz/inzerat/225094610/celakovice-prodej-dv-bytu-21l-o-celkove-vymere-55-m2-uli.php) | 5 200 000 Kč | Bazoš.cz | 2026-10-19 |
 | **❌ Staženo z inzerce** | [[Bazoš Byt] Prodej bytu 2+1, 57 m², Čelákovice, ul. náměstí 5. května](https://reality.bazos.cz/inzerat/224876656/prodej-bytu-21-57-m-celakovice-ul-namesti-5-kvetna.php) | 6 199 999 Kč | Bazoš.cz | 2026-10-19 |
 | **❌ Staženo z inzerce** | [[Bazoš Dům] Prodej rodinného domu 200 m², Čelákovice, ev.č. 00335](https://reality.bazos.cz/inzerat/224723725/prodej-rodinneho-domu-200-m-celakovice-evc-00335.php) | 12 690 000 Kč | Bazoš.cz | 2026-10-19 |
