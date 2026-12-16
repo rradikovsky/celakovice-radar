@@ -1,7 +1,7 @@
 # 🏠 Realitní Radar Čelákovice
 
-Poslední aktualizace: **16.12.2026 10:52:40 (ČR)**  
-Stav posledního skenu (nalezeno aktivních): `Sreality: 0 | Reality.iDNES: 26 | Bazoš: 5`
+Poslední aktualizace: **16.12.2026 20:45:53 (ČR)**  
+Stav posledního skenu (nalezeno aktivních): `Sreality: 0 | Reality.iDNES: 26 | Bazoš: 4`
 
 | Status | Název / Odkaz | Cena | Zdroj | První výskyt |
 | :--- | :--- | :--- | :--- | :--- |
@@ -31,9 +31,6 @@ Stav posledního skenu (nalezeno aktivních): `Sreality: 0 | Reality.iDNES: 26 |
 			) | Reality.iDNES | 2026-11-11 |
 | **✅ Aktivní** | [[Pozemek] prodej louky 3 589 m² (Čelákovice)](https://reality.idnes.cz/detail/prodej/pozemek/celakovice/6afe154073b3d11d88074125/) | 249 000 Kč (69 Kč/m²
 			) | Reality.iDNES | 2026-11-19 |
-| **✅ Aktivní** | [[Pozemek] prodej pole 60 521 m² (Čelákovice - Sedlčánky)](https://reality.idnes.cz/detail/prodej/pozemek/celakovice/6b06a70db1f13f22b108318e/) | 4 115 428 Kč (68 Kč/m²
-			) | Reality.iDNES | 2026-11-25 |
-| **✅ Aktivní** | [[Pozemek] Zemědělská půda, prodej, Sedlčánky, Čelákovice, Praha východ](https://reality.bazos.cz/inzerat/226925815/zemedelska-puda-prodej-sedlcanky-celakovice-praha-vychod.php) | 4 115 428 Kč | Bazoš.cz | 2026-11-25 |
 | **✅ Aktivní** | [[Pozemek] prodej pozemku 604 m² (Čelákovice)](https://reality.idnes.cz/detail/prodej/pozemek/celakovice/6b08407f28fe0b47e5077c56/) | 217 691 Kč (360 Kč/m²
 			) | Reality.iDNES | 2026-11-26 |
 | **✅ Aktivní** | [[Pozemek] prodej pole 1 502 m² (Čelákovice)](https://reality.idnes.cz/detail/prodej/pozemek/celakovice/6b08393471c66772490f8b8d/) | 66 093 Kč (44 Kč/m²
@@ -75,3 +72,6 @@ Stav posledního skenu (nalezeno aktivních): `Sreality: 0 | Reality.iDNES: 26 |
 | **❌ Staženo z inzerce** | [[Pozemek] prodej pole 14 376 m² (Čelákovice - Sedlčánky)](https://reality.idnes.cz/detail/prodej/pozemek/celakovice/6b055ac56e609cd3f409ef34/) | 1 020 696 Kč (71 Kč/m²
 			) | Reality.iDNES | 2026-11-24 |
 | **❌ Staženo z inzerce** | [[Pozemek] Zemědělská půda, prodej, Sedlčánky, Čelákovice, Praha východ](https://reality.bazos.cz/inzerat/226884258/zemedelska-puda-prodej-sedlcanky-celakovice-praha-vychod.php) | 1 020 696 Kč | Bazoš.cz | 2026-11-24 |
+| **❌ Staženo z inzerce** | [[Pozemek] prodej pole 60 521 m² (Čelákovice - Sedlčánky)](https://reality.idnes.cz/detail/prodej/pozemek/celakovice/6b06a70db1f13f22b108318e/) | 4 115 428 Kč (68 Kč/m²
+			) | Reality.iDNES | 2026-11-25 |
+| **❌ Staženo z inzerce** | [[Pozemek] Zemědělská půda, prodej, Sedlčánky, Čelákovice, Praha východ](https://reality.bazos.cz/inzerat/226925815/zemedelska-puda-prodej-sedlcanky-celakovice-praha-vychod.php) | 4 115 428 Kč | Bazoš.cz | 2026-11-25 |
