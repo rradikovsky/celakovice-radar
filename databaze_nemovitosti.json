@@ -487,5 +487,14 @@
     "status": "✅ Aktivní",
     "first_seen": "2026-12-13",
     "fingerprint": "Byt_80_6500000"
+  },
+  "idnes_6b240bccbc3768ccb50477ea": {
+    "title": "[Pozemek] prodej chaty/chalupy 360 m² s pozemkem 360 m² (Rumunská, Čelákovice)",
+    "price": "Cena na vyžádání",
+    "url": "https://reality.idnes.cz/detail/prodej/dum/celakovice-rumunska/6b240bccbc3768ccb50477ea/",
+    "source": "Reality.iDNES",
+    "status": "🔥 Novinka",
+    "first_seen": "2026-12-17",
+    "fingerprint": "Pozemek_360_info"
   }
 }

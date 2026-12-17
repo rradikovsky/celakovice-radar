@@ -1,10 +1,11 @@
 # 🏠 Realitní Radar Čelákovice
 
-Poslední aktualizace: **17.12.2026 15:36:25 (ČR)**  
+Poslední aktualizace: **17.12.2026 20:17:09 (ČR)**  
 Stav posledního skenu (nalezeno aktivních): `Sreality: 0 | Reality.iDNES: 26 | Bazoš: 4`
 
 | Status | Název / Odkaz | Cena | Zdroj | První výskyt |
 | :--- | :--- | :--- | :--- | :--- |
+| **🔥 Novinka** | [[Pozemek] prodej chaty/chalupy 360 m² s pozemkem 360 m² (Rumunská, Čelákovice)](https://reality.idnes.cz/detail/prodej/dum/celakovice-rumunska/6b240bccbc3768ccb50477ea/) | Cena na vyžádání | Reality.iDNES | 2026-12-17 |
 | **📉 Změna ceny** | [[Pozemek/Jiné] prodejstavebního pozemku 767 m² (Druhá, Čelákovice - Záluží)](https://reality.idnes.cz/detail/prodej/pozemek/celakovice-druha/6ad1cb3e9b46a3cb7a085318/) | 8 437 000 Kč (11 000 Kč/m²
 			) (původně 8 437 000 Kč(11 000 Kč/m²
 			)) | Reality.iDNES | 2026-10-20 |
