@@ -502,7 +502,7 @@
     "price": "150 000 Kč",
     "url": "https://reality.idnes.cz/detail/prodej/dum/celakovice-rumunska/6b28e8cbd763bf4ed905e21c/",
     "source": "Reality.iDNES",
-    "status": "🔥 Novinka",
+    "status": "✅ Aktivní",
     "first_seen": "2026-12-21",
     "fingerprint": "Pozemek_360_200000"
   },
@@ -511,7 +511,7 @@
     "price": "10 500 000 Kč",
     "url": "https://reality.bazos.cz/inzerat/228028016/prodej-bytu-4kk-1036-m-terasa-garaz-celakovice.php",
     "source": "Bazoš.cz",
-    "status": "🔥 Novinka",
+    "status": "✅ Aktivní",
     "first_seen": "2026-12-21",
     "fingerprint": "Byt_6_10500000"
   }
