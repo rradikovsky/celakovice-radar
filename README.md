@@ -1,7 +1,7 @@
 # 🏠 Realitní Radar Čelákovice
 
-Poslední aktualizace: **30.12.2026 05:36:33 (ČR)**  
-Stav posledního skenu (nalezeno aktivních): `Sreality: 0 | Reality.iDNES: 26 | Bazoš: 4`
+Poslední aktualizace: **30.12.2026 13:14:04 (ČR)**  
+Stav posledního skenu (nalezeno aktivních): `Sreality: 0 | Reality.iDNES: 26 | Bazoš: 5`
 
 | Status | Název / Odkaz | Cena | Zdroj | První výskyt |
 | :--- | :--- | :--- | :--- | :--- |
@@ -25,6 +25,7 @@ Stav posledního skenu (nalezeno aktivních): `Sreality: 0 | Reality.iDNES: 26 |
 | **✅ Aktivní** | [[Dům] prodejdomu 131 m² s pozemkem 1 m² (Čelákovice)](https://reality.idnes.cz/detail/prodej/dum/celakovice/6accf860bc4b41c9e708a787/) | 4 749 000 Kč | Reality.iDNES | 2026-10-20 |
 | **✅ Aktivní** | [[Byt] prodejbytu 3+kk 105 m² (Dělnická, Čelákovice)](https://reality.idnes.cz/detail/prodej/byt/celakovice-delnicka/666319d89a449daf8103ed0e/) | 8 990 000 Kč | Reality.iDNES | 2026-10-20 |
 | **✅ Aktivní** | [[Dům] prodej domu 314 m² s pozemkem 695 m² (Masarykova, Čelákovice)](https://reality.idnes.cz/detail/prodej/dum/celakovice-masarykova/6ae32215ecc241fdd903b9a2/) | 24 444 500 Kč | Reality.iDNES | 2026-10-29 |
+| **✅ Aktivní** | [[Pozemek] Prodej pozemku 4264 m2 Přístavní, Čelákovice](https://reality.bazos.cz/inzerat/225761343/prodej-pozemku-4264-m2-pristavni-celakovice.php) | 13 800 000 Kč | Bazoš.cz | 2026-10-30 |
 | **✅ Aktivní** | [[Dům] prodej domu 675 m² s pozemkem 2 791 m² (Vašátkova, Čelákovice)](https://reality.idnes.cz/detail/prodej/dum/celakovice-vasatkova/69ce67f506876c3efa0631a4/) | 42 000 000 Kč | Reality.iDNES | 2026-11-02 |
 | **✅ Aktivní** | [[Pozemek] prodej komerčního objektu (jiného typu) 463 m² (Sokolovská, Čelákovice)](https://reality.idnes.cz/detail/prodej/komercni-nemovitost/celakovice-sokolovska/6af4704f3881dadca206d27c/) | 15 000 000 Kč (32 397 Kč/m²
 			) | Reality.iDNES | 2026-11-11 |
@@ -66,7 +67,6 @@ Stav posledního skenu (nalezeno aktivních): `Sreality: 0 | Reality.iDNES: 26 |
 			) | Reality.iDNES | 2026-10-21 |
 | **❌ Staženo z inzerce** | [[Dům] prodej domu 202 m² s pozemkem 209 m² (Na Požárech, Čelákovice)](https://reality.idnes.cz/detail/prodej/dum/celakovice-na-pozarech/6ae1f5856c8a0fbada07a2a8/) | 13 950 000 Kč | Reality.iDNES + Bazoš.cz | 2026-10-28 |
 | **❌ Staženo z inzerce** | [[Garáž] Garáž Čalákovice](https://reality.bazos.cz/inzerat/225723044/garaz-calakovice.php) | 900 000 Kč | Bazoš.cz | 2026-10-29 |
-| **❌ Staženo z inzerce** | [[Pozemek] Prodej pozemku 4264 m2 Přístavní, Čelákovice](https://reality.bazos.cz/inzerat/225761343/prodej-pozemku-4264-m2-pristavni-celakovice.php) | 13 800 000 Kč | Bazoš.cz | 2026-10-30 |
 | **❌ Staženo z inzerce** | [[Garáž] Garáž Čelákovice](https://reality.bazos.cz/inzerat/225792870/garaz-celakovice.php) | 800 000 Kč | Bazoš.cz | 2026-10-31 |
 | **❌ Staženo z inzerce** | [[Byt] prodej bytu 2+1 57 m² (náměstí 5. května, Čelákovice)](https://reality.idnes.cz/detail/prodej/byt/celakovice-namesti-5-kvetna/6ae9f4b36c771b0f9c003bef/) | 6 000 000 Kč | Reality.iDNES + Bazoš.cz | 2026-11-03 |
 | **❌ Staženo z inzerce** | [[Byt] prodej bytu 2+1 51 m² (Stankovského, Čelákovice)](https://reality.idnes.cz/detail/prodej/byt/celakovice-stankovskeho/6af2ed0767dcd38e410c47a4/) | 5 500 000 Kč | Reality.iDNES | 2026-11-10 |
